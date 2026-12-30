@@ -371,7 +371,7 @@ jobs:
             --winget winget/pybun.yaml
 
       - name: Create pull request
-        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8
         with:
           title: "chore(release): update package managers for v${{ steps.release_version.outputs.version }}"
           body: "Automated update for Homebrew/Scoop/winget manifests."
@@ -403,7 +403,7 @@ jobs:
           path: release-metadata
 
       - name: Create release
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3
         with:
           files: |
             artifacts/**/*.tar.gz
